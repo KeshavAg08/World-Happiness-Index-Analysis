@@ -191,10 +191,3 @@ The project generates **17 charts** covering:
 ## Author
 
 **Keshav Agarwal**
-- Roll No: 25SCS1003001000
-- Section: 1CSE22
-- Submitted to: Ishu K Chaudhary
-
----
-
-*Built with Python, powered by curiosity.*
